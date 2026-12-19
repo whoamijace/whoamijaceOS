@@ -1,0 +1,56 @@
+{
+  "area": "Personal daily planning systems",
+  "slug": "daily-planning-system",
+  "keywords": ["daily planning", "daily planner", "weekly review", "brain dump", "plan tomorrow", "scattered brain", "planning system"],
+  "channels": [
+    {"name": "Rachelle in theory", "url": "https://www.youtube.com/channel/UC1OLfEQ-DeCFBSUIyPgVqmw"},
+    {"name": "Ruri Ohama", "url": "https://www.youtube.com/channel/UCKtiMrNZq0gGbPTnsMu7Bsw"},
+    {"name": "MomYePlans", "url": "https://www.youtube.com/channel/UCH0RcTeHArm3dhR6Yljjh1g"},
+    {"name": "AI Edge", "url": "https://www.youtube.com/channel/UC-PQKtrPhk3JXyjUleBLgQQ"}
+  ],
+  "videos": [
+    {"id": "XxKdyRhhI-Q", "title": "One notebook for everything on your to-do list", "channel": "Rachelle in theory", "upload_date": "20250713"},
+    {"id": "eA2Zi7RGq2g", "title": "The tool that turns your scattered thoughts into actionable plans", "channel": "Rachelle in theory", "upload_date": "20261011"},
+    {"id": "U6O95TeUPZw", "title": "How to actually stick to your plans with ADHD (it's not discipline)", "channel": "Ruri Ohama", "upload_date": "20251012"},
+    {"id": "j21jphA1Q0M", "title": "Better than GTD? The Franklin Covey Planner System EXPLAINED + how to implement it in your planner!", "channel": "MomYePlans", "upload_date": "20230223"},
+    {"id": "U8A0FT7---o", "title": "Finally figured out my planner system... #combinationmethod", "channel": "MomYePlans", "upload_date": "20240518"},
+    {"id": "CvLkhGWZlvE", "title": "How I Turned Claude Into My Personal Assistant (Full Guide)", "channel": "AI Edge", "upload_date": "20260514"}
+  ],
+  "rules": [
+    {"id": "STEP-01", "kind": "step", "text": "Capture every loose thought into one inbox with no decision at that moment: no category, no importance, no urgency. Move notes made elsewhere into it soon, then discard the original.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 449}, {"video_id": "XxKdyRhhI-Q", "t": 471}]},
+    {"id": "STEP-02", "kind": "step", "text": "About once a week, more often when busy, sort the inbox from the top, one item at a time and in order. Finish each item before the next, and clear it from the inbox once it has moved.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 492}, {"video_id": "XxKdyRhhI-Q", "t": 594}, {"video_id": "XxKdyRhhI-Q", "t": 1185}, {"video_id": "XxKdyRhhI-Q", "t": 1205}]},
+    {"id": "STEP-03", "kind": "step", "text": "When a capture becomes a to-do, reword it so your future self can act without remembering the context: 'set up meeting with boss' becomes 'set up meeting with boss to discuss report video'.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 553}, {"video_id": "XxKdyRhhI-Q", "t": 574}]},
+    {"id": "STEP-04", "kind": "step", "text": "If a capture is too vague or incomplete to act on, expand it in a rough thinking space first, then move the result to the calendar, to-dos or project. Better lists alone do not fix vague captures.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "eA2Zi7RGq2g", "t": 126}, {"video_id": "eA2Zi7RGq2g", "t": 147}, {"video_id": "eA2Zi7RGq2g", "t": 440}]},
+    {"id": "STEP-05", "kind": "step", "text": "Treat anything with several steps as a project with a specific title and only its first action written down. Put that action on the to-do list only when you are ready to start the project.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 617}, {"video_id": "XxKdyRhhI-Q", "t": 680}, {"video_id": "XxKdyRhhI-Q", "t": 701}, {"video_id": "XxKdyRhhI-Q", "t": 721}]},
+    {"id": "STEP-06", "kind": "step", "text": "Keep things you are waiting on from other people in their own list, worded as 'follow up with <person>' with the date to do it.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 804}, {"video_id": "XxKdyRhhI-Q", "t": 825}, {"video_id": "U8A0FT7---o", "t": 509}]},
+    {"id": "STEP-07", "kind": "step", "text": "In weekly planning, choose no more than six big items across your roles, with yourself as the first role, and schedule them before anything else.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "j21jphA1Q0M", "t": 276}, {"video_id": "j21jphA1Q0M", "t": 383}]},
+    {"id": "STEP-08", "kind": "step", "text": "For a project with a deadline, start from the final date and work backwards, giving each step a number of days before the deadline by which it must be finished, in the order that each step unlocks the next. Save the steps for reuse when that kind of project recurs.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 218}, {"video_id": "U6O95TeUPZw", "t": 243}, {"video_id": "U6O95TeUPZw", "t": 266}, {"video_id": "U6O95TeUPZw", "t": 312}]},
+    {"id": "STEP-09", "kind": "step", "text": "Each morning, star the three to five tasks to finish that day and show them as the key items on the home screen.", "evidence": "both", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "CvLkhGWZlvE", "t": 455}, {"video_id": "CvLkhGWZlvE", "t": 475}]},
+    {"id": "STEP-10", "kind": "step", "text": "Sort the day's tasks into two to four groups by type of work instead of clock times. Add up rough estimates, keep each group under two hours, and choose the order by that day's energy.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 579}, {"video_id": "U6O95TeUPZw", "t": 669}, {"video_id": "U6O95TeUPZw", "t": 692}, {"video_id": "U6O95TeUPZw", "t": 783}]},
+    {"id": "STEP-11", "kind": "step", "text": "As part of an evening wind-down, speak or type a short account of the day: what happened, where you struggled, where you did well and why.", "evidence": "both", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "CvLkhGWZlvE", "t": 561}]},
+    {"id": "RULE-01", "kind": "rule", "text": "Show urgency as a ready-made plain label worked out from the dates (past due, due today, better start soon, on track), so the person never has to calculate it on an overwhelmed day.", "evidence": "both", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 356}, {"video_id": "U6O95TeUPZw", "t": 402}, {"video_id": "U6O95TeUPZw", "t": 444}]},
+    {"id": "RULE-02", "kind": "rule", "text": "Keep tasks with no set day on one standing list that stays in view, so they need no carrying forward each week. At month end, check that every leftover was done, moved to next month or put on that list.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U8A0FT7---o", "t": 487}, {"video_id": "U8A0FT7---o", "t": 573}, {"video_id": "U8A0FT7---o", "t": 616}]},
+    {"id": "RULE-03", "kind": "rule", "text": "Do not copy appointments that already live in a calendar into the planner; write only the tasks to get done.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U8A0FT7---o", "t": 402}, {"video_id": "j21jphA1Q0M", "t": 640}]},
+    {"id": "RULE-04", "kind": "rule", "text": "Keep three to five goals for the month somewhere you see every day, because goals out of sight are forgotten.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "CvLkhGWZlvE", "t": 810}, {"video_id": "CvLkhGWZlvE", "t": 830}]},
+    {"id": "RULE-05", "kind": "rule", "text": "Plan at least 15 minutes between blocks of work or whenever you leave the desk, rather than assuming a five-minute gap.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 827}, {"video_id": "U6O95TeUPZw", "t": 849}]},
+    {"id": "RULE-06", "kind": "rule", "text": "Record estimated against actual time by type of task and plan from the averages: a task avoided as 'two hours' may take ten minutes.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 914}, {"video_id": "U6O95TeUPZw", "t": 938}, {"video_id": "U6O95TeUPZw", "t": 959}]},
+    {"id": "RULE-07", "kind": "rule", "text": "Start with one method only, in whatever tool is handy, and try it for a week. Expect to keep adjusting as energy changes.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 1142}, {"video_id": "U6O95TeUPZw", "t": 1096}]},
+    {"id": "PIT-01", "kind": "pitfall", "text": "Several separate planners, notebooks and apps force a 'where does this go?' decision on every item. The decisions are tiring, so captures get avoided and the systems are abandoned.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 86}, {"video_id": "XxKdyRhhI-Q", "t": 107}, {"video_id": "eA2Zi7RGq2g", "t": 83}, {"video_id": "eA2Zi7RGq2g", "t": 356}]},
+    {"id": "PIT-02", "kind": "pitfall", "text": "Capture that depends on remembering to open an app and log by hand gets missed. Make it one press from anywhere, such as the phone's Action button opening a voice note.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "CvLkhGWZlvE", "t": 20}, {"video_id": "CvLkhGWZlvE", "t": 122}]},
+    {"id": "PIT-03", "kind": "pitfall", "text": "Do not schedule every minute of the day. One disruption breaks the plan, it is too detailed to repair, and the person quits it.", "evidence": "said", "actor": "claude", "confidence": "medium", "cites": [{"video_id": "U6O95TeUPZw", "t": 513}, {"video_id": "U6O95TeUPZw", "t": 535}, {"video_id": "U6O95TeUPZw", "t": 558}]},
+    {"id": "CHECK-01", "kind": "result-check", "text": "After about a month of consistent use, you should no longer panic about where something was written down. Perfection is not needed: even about 70% captured in one place helps.", "evidence": "said", "actor": "owner", "confidence": "medium", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 1142}, {"video_id": "XxKdyRhhI-Q", "t": 1162}]}
+  ],
+  "conflicts": [
+    {"topic": "A separate someday list for ideas you cannot act on now",
+     "sides": [
+       {"text": "Keep a separate someday list instead of deleting the idea, so it has a home and stays out of the working list.", "cites": [{"video_id": "XxKdyRhhI-Q", "t": 909}, {"video_id": "XxKdyRhhI-Q", "t": 931}, {"video_id": "j21jphA1Q0M", "t": 893}, {"video_id": "j21jphA1Q0M", "t": 1018}]},
+       {"text": "Skip separate next-action and someday lists; one long-term to-do list plus a waiting-on list is enough.", "cites": [{"video_id": "U8A0FT7---o", "t": 551}]}
+     ]},
+    {"topic": "Whether must-do tasks get a clock time",
+     "sides": [
+       {"text": "Block out a chunk of the day's schedule for the must-do tasks only.", "cites": [{"video_id": "j21jphA1Q0M", "t": 640}, {"video_id": "j21jphA1Q0M", "t": 663}]},
+       {"text": "Give no task a clock time; assign it to a type-of-work sprint, because time blocking is too strict.", "cites": [{"video_id": "U6O95TeUPZw", "t": 558}, {"video_id": "U6O95TeUPZw", "t": 579}, {"video_id": "U6O95TeUPZw", "t": 646}]}
+     ]}
+  ],
+  "dropped": 97
+}

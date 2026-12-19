@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Get Up</title>
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Get Up">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/icon-192.png">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<svg id="drape" class="off" aria-hidden="true"></svg>
+<p class="sr" id="say" aria-live="polite"></p>
+<main id="main"></main>
+<button type="button" class="round" id="capture" aria-label="Write down a thought" hidden></button>
+<nav class="glass" id="nav" aria-label="Areas" hidden></nav>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<div id="toast" class="glass" popover="manual"></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

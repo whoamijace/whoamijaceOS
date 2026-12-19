@@ -1,0 +1,12 @@
+{
+  "name": "get-up",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node app/server.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "web-push": "^4.0.0"
+  }
+}
