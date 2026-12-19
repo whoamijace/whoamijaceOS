@@ -2,6 +2,8 @@
 
 Started 2026-12-19. A private daily app for the owner's iPhone, from idea 4 (Personal OS) in `F:/Projects/idea-notebook`. The design was chosen by the owner on 2026-12-19: one carved white figure in black space whose posture is the day.
 
+**Home since 2026-12-19:** `D:/whoamijaceOS`, git repo https://github.com/whoamijace/whoamijaceOS (public; `data/` is never committed). The old folder is kept, not deleted, as `F:/Projects/get-up-old`. `data-snapshot-1603/` here is an earlier copy of the data, kept aside.
+
 ## Run it
 - Start: `powershell -ExecutionPolicy Bypass -File start.ps1`. Server on 127.0.0.1:8900, phone through Tailscale on https port 8901. Never Funnel.
 - It does not start by itself with Windows. That needs the owner's yes.
