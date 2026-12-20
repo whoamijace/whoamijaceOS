@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, readFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { due, dayOf } from "../app/lib/reminders.mjs";
@@ -48,4 +48,12 @@ test("a reminder that went out is remembered even if the file cannot be written"
   await p.mark("morning", "2026-12-20").catch(() => {});
   assert.equal(p.sent.morning, "2026-12-20"); assert.equal(n, 1);
   assert.equal((await makePush(d)).key, p.key); // and the app still starts
+});
+test("a reminders file without its private key gets fresh keys and forgets old phones", async () => {
+  const d = await mkdtemp(path.join(os.tmpdir(), "getup-p-"));
+  await writeFile(path.join(d, "push.json"), JSON.stringify({ keys: { publicKey: "PUB" }, subs: [{ endpoint: "https://web.push.apple.com/x", keys: { p256dh: "a", auth: "b" } }], sent: {} }));
+  const p = await makePush(d, async () => {});
+  assert.notEqual(p.key, "PUB");
+  assert.equal(p.count(), 0);
+  assert.equal(typeof JSON.parse(await readFile(path.join(d, "push.json"), "utf8")).keys.privateKey, "string");
 });

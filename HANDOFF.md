@@ -18,6 +18,7 @@ Started 2026-12-19. A private daily app for the owner's iPhone, from idea 4 (Per
 - The phone keeps a full copy and works without signal. The PC copy is `data/store.json`.
 - A backup is written every hour into that day's file: `data/backups/` (60 days) and `D:/Archives/Backups/get-up/`.
 - **To restore:** stop the server, move `data/store.json` aside (do not delete it), copy the chosen backup to `data/store.json`, start again. Each backup carries a new id, so the phone notices and both sides fill in what the other is missing. If both hold a record, the newest change wins.
+- Backups never hold the push private key. Restoring push.json from a backup makes new keys, so turn reminders on again on the phone.
 - `data/push.json` holds the private reminder keys. Never print or share it.
 - There is no login. Any device he allows on his own Tailscale network can open it.
 

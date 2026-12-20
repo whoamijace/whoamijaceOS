@@ -10,6 +10,8 @@ export async function makePush(dir, send = webpush.sendNotification) {
   let s, existed = true;
   try { s = JSON.parse(await readFile(file, "utf8")); }
   catch (e) { if (e.code !== "ENOENT") throw e; existed = false; s = { keys: webpush.generateVAPIDKeys(), subs: [], sent: {} }; }
+  // Old phone subscriptions are tied to the old key and are useless without it.
+  if (!s.keys?.privateKey) s = { keys: webpush.generateVAPIDKeys(), subs: [], sent: s.sent ?? {} };
   let q = Promise.resolve();
   const save = () => (q = q.catch(() => {}).then(async () => { await writeFile(file + ".tmp", JSON.stringify(s), { flush: true }); await swap(file + ".tmp", file); }));
   await save().catch((e) => { if (!existed) throw e; console.error("reminders file cannot be written", e.code); }); // the app itself must still start

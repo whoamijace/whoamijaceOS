@@ -59,7 +59,13 @@ export async function makeStore(dir, { backupDir, now = Date.now } = {}) {
     // A new id in every backup: after a restore, each phone sees a different store and sends and fetches everything again.
     await writeFile(to, JSON.stringify({ ...db, id: randomUUID() }), { flush: true });
     const copies = [name];
-    await copyFile(path.join(dir, "push.json"), path.join(backups, "push.json")).then(() => copies.push("push.json"), (e) => { if (e.code !== "ENOENT") throw e; });
+    // The private key never goes into a backup: a restored push.json gets fresh keys instead.
+    await readFile(path.join(dir, "push.json"), "utf8").then(async (t) => {
+      const p = JSON.parse(t);
+      if (p.keys) delete p.keys.privateKey;
+      await writeFile(path.join(backups, "push.json"), JSON.stringify(p), { flush: true });
+      copies.push("push.json");
+    }, (e) => { if (e.code !== "ENOENT") throw e; });
     let second = !!backupDir;
     if (backupDir) try { await mkdir(backupDir, { recursive: true }); for (const c of copies) await copyFile(path.join(backups, c), path.join(backupDir, c)); }
       catch { second = false; } // the other drive is missing: say so, but keep the first copy

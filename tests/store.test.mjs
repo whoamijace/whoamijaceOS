@@ -73,3 +73,16 @@ test("every start has a new id, so restoring the same file twice is noticed", as
   const d = await dir(), s = await makeStore(d); await s.sync({ changes: [{ k: "x", v: 1, t: 1 }] });
   const one = (await makeStore(d)).all().id, two = (await makeStore(d)).all().id; assert.notEqual(one, two);
 });
+test("a backup never carries the push private key", async () => {
+  const d = await dir(), b = await dir();
+  await writeFile(path.join(d, "push.json"), JSON.stringify({ keys: { publicKey: "PUB", privateKey: "PRIV" }, subs: [], sent: {} }));
+  const s = await makeStore(d, { backupDir: b });
+  await s.sync({ changes: [{ k: "x", v: 1, t: 1 }] }); // backup() skips an empty store
+  await s.backup("2026-12-19");
+  for (const f of [path.join(d, "backups", "push.json"), path.join(b, "push.json")]) {
+    const t = await readFile(f, "utf8");
+    assert.ok(!t.includes("PRIV"));
+    assert.equal(JSON.parse(t).keys.publicKey, "PUB");
+  }
+  assert.ok((await readFile(path.join(d, "push.json"), "utf8")).includes("PRIV")); // live file untouched
+});
